@@ -22,7 +22,7 @@ declare(strict_types=1);
  * @author         Goffy - Email:<webmaster@wedega.com> - Website:<https://wedega.com> / <https://xoops.org>
  */
 // Admin Edit
-\define('_MB_WGTRANSIFEX_DISPLAY', 'How Many Tables to Display');
+\define('_MB_WGTRANSIFEX_DISPLAY', 'Number of packages to display');
 \define('_MB_WGTRANSIFEX_TITLE_LENGTH', 'Title Length');
 \define('_MB_WGTRANSIFEX_CATTODISPLAY', 'Categories to Display');
 \define('_MB_WGTRANSIFEX_ALLCAT', 'All Categories');

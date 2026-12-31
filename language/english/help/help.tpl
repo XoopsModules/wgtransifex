@@ -7,17 +7,17 @@
     <!-- -----Help Content ---------- -->
     <h4 class="odd">Description</h4>
     <p class="even">
-        The wgTransifex module can be used to modules in XOOPS<br><br>
+        Use wgTransifex to download and provide language packages from Transifex in XOOPS.<br><br>
     </p>
     <h4 class="odd">Install/uninstall</h4>
     <p class="even">
 No special measures necessary, follow the standard installation process and extract the wgtransifex folder into the ../modules directory. Install the module through Admin -> System Module -> Modules. <br><br>
-Detailed instructions on installing modules are available in the <a href="http://goo.gl/adT2i">XOOPS Operations Manual</a>
+Detailed instructions on installing modules are available in the <a href="https://xoops.gitbook.io/xoops-operations-guide/the-admin-interface/modules/installing-the-module">XOOPS Operations Manual</a>
     </p>
     <h4 class="odd">Features</h4>
     <p class="even">
-        The ModuleBuilder module continues to expand, to get to the conditions to create modules, more and more sophisticated.<br>
-        For this reason, I invite all developers to report and send in svn any changes or additions to this module, so that we can jointly contribute to the development <br><br>
+        The module can read projects, resources and translations from Transifex and create language packages in zip format.<br>
+        Users can also request new language packages and report existing packages as broken. <br><br>
     </p>
     <h4 class="odd">Tutorial</h4>
     <p class="even">
