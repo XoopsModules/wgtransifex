@@ -259,7 +259,7 @@ require_once __DIR__ . '/main.php';
 \define('_AM_WGTRANSIFEX_REQUEST_SUBMITTER', 'Inskickat av');
 \define('_AM_WGTRANSIFEX_REQUEST_PROJECT_NOTINLIST', '--- Finns inte i listan ---');
 \define('_AM_WGTRANSIFEX_REQUEST_INFO', 'Finns inte i listan');
-\define('_AM_WGTRANSIFEX_REQUEST_INFO_DESC', 'Om projektet/modulen som du vill ha inte finns i listan anger du namnet här');
+\define('_AM_WGTRANSIFEX_REQUEST_INFO_DESC', 'Om projektet eller modulen du vill ha saknas i listan anger du namnet här');
 // bulk actions
 \define('_AM_WGTRANSIFEX_BULKACTION_INFO1', 'Med massåtgärder kan du utföra flera åtgärder samtidigt. Använd denna funktion endast om du är förtrogen med modulens funktioner!');
 \define('_AM_WGTRANSIFEX_BULKACTION_INFO2', 'Observera: Vid massåtgärder kan olika PHP-fel uppstå (t.ex. att tidsgränsen för PHP överskrids). Om du startar om massåtgärderna fortsätter modulen från den senaste avbrottspunkten.');
