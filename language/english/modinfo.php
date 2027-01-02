@@ -24,7 +24,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/common.php';
 // ---------------- Admin Main ----------------
 \define('_MI_WGTRANSIFEX_NAME', 'wgTransifex');
-\define('_MI_WGTRANSIFEX_DESC', 'This module is for doing following...');
+\define('_MI_WGTRANSIFEX_DESC', 'Manage and provide language packages from Transifex.');
 // ---------------- Admin Menu ----------------
 \define('_MI_WGTRANSIFEX_ADMENU1', 'Dashboard');
 \define('_MI_WGTRANSIFEX_ADMENU2', 'Projects');

@@ -19,4 +19,3 @@ declare(strict_types=1);
  * @license        GPL 2.0 or later
  * @author         Goffy - Email:<webmaster@wedega.com> - Website:<https://wedega.com> / <https://xoops.org>
  */
- 
